@@ -42,37 +42,6 @@ Offer Engine
 FastAPI Endpoints
 ---
 
-## 📂 Project Structure
-
-ai_customer_retention/
-│
-├── data/
-│ └── raw/
-│ ├── orders.csv
-│ ├── order_products__prior.csv
-│ ├── products.csv
-│ ├── aisles.csv
-│ └── departments.csv
-│
-├── src/
-│ ├── app.py # FastAPI inference service
-│ ├── data_ingestion.py # Data loading and preparation
-│ ├── feature_engineering.py # Customer-level feature creation
-│ ├── churn_labeling.py # Churn labeling logic
-│ ├── train_model.py # Short-term churn model training
-│ ├── survival_model.py # Survival analysis model
-│ ├── explainability.py # SHAP-based explanations
-│ └── offer_engine.py # Retention offer logic
-│
-├── models/
-│ ├── short_term_model.joblib
-│ ├── short_term_metadata.json
-│ └── survival_model.joblib
-│
-├── requirements.txt
-└── README.md
----
-
 ## 📊 Dataset
 
 - **Source:** Instacart Online Grocery Basket Analysis (Kaggle)  
